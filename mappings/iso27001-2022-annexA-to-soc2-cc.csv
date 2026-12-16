@@ -1,8 +1,8 @@
 iso_control,iso_topic,iso_theme,soc2_primary,soc2_secondary,strength,shared_evidence,notes
-A.5.1,Policies for information security,Organizational,CC5.3,CC1.1,direct,Approved information security policy set with version history and evidence of annual review,SOC 2 also expects communication and acknowledgement - keep the acknowledgement records
+A.5.1,Policies for information security,Organizational,CC5.3,CC1.1,direct,Approved information security policy set with version history and evidence of annual review,SOC 2 also expects communication and acknowledgement - keep the acknowledgement records.
 A.5.2,Information security roles and responsibilities,Organizational,CC1.3,CC1.5,direct,"Role descriptions, RACI, org chart showing the security reporting line",
 A.5.3,Segregation of duties,Organizational,CC5.1,CC6.3,direct,Segregation of duties matrix and conflicting-access review output,
-A.5.4,Management responsibilities,Organizational,CC1.5,CC1.1,partial,Management review minutes and signed policy attestations,"ISO clause 5.1 carries the leadership requirement, not Annex A"
+A.5.4,Management responsibilities,Organizational,CC1.5,CC1.1,partial,Management review minutes and signed policy attestations,"ISO clause 5.1 carries the leadership requirement, not Annex A."
 A.5.5,Contact with authorities,Organizational,CC2.3,CC7.4,partial,Regulator and law-enforcement contact list held in the incident response plan,
 A.5.6,Contact with special interest groups,Organizational,CC2.3,,supporting,Membership records and threat-sharing group participation,
 A.5.7,Threat intelligence,Organizational,CC7.2,CC3.2,partial,"Threat feed sources, intake process, and examples of intelligence acted on",
@@ -10,8 +10,8 @@ A.5.8,Information security in project management,Organizational,CC3.4,CC8.1,dire
 A.5.9,Inventory of information and other associated assets,Organizational,CC6.1,CC3.2; A1.1,direct,"Asset register showing owner, classification and location",
 A.5.10,Acceptable use of information and other associated assets,Organizational,CC5.3,CC1.1,direct,Acceptable use policy with signed acknowledgements,
 A.5.11,Return of assets,Organizational,CC6.5,CC6.3,direct,Offboarding checklist with asset return sign-off,
-A.5.12,Classification of information,Organizational,C1.1,CC6.1; CC6.7,direct,Classification scheme with applied examples,
-A.5.13,Labelling of information,Organizational,C1.1,CC6.7,partial,Labelling standard and sample labelled records,
+A.5.12,Classification of information,Organizational,C1.1,CC6.1; CC6.7,direct,Classification scheme with applied examples,Only in scope if the Confidentiality category is selected.
+A.5.13,Labelling of information,Organizational,C1.1,CC6.7,partial,Labelling standard and sample labelled records,Only in scope if the Confidentiality category is selected.
 A.5.14,Information transfer,Organizational,CC6.7,C1.1,direct,"Encryption-in-transit configuration, secure transfer procedure, DLP rules",
 A.5.15,Access control,Organizational,CC6.1,CC6.2; CC6.3,direct,Access control policy and role-to-permission matrix,
 A.5.16,Identity management,Organizational,CC6.2,CC6.1,direct,Joiner/mover/leaver process with ticket evidence,
@@ -19,7 +19,7 @@ A.5.17,Authentication information,Organizational,CC6.1,CC6.6,direct,Password and
 A.5.18,Access rights,Organizational,CC6.3,CC6.2,direct,Periodic access review and recertification records,
 A.5.19,Information security in supplier relationships,Organizational,CC9.2,CC3.2,direct,Vendor inventory with risk tiering,
 A.5.20,Addressing information security within supplier agreements,Organizational,CC9.2,,direct,Executed contracts with security clauses and data processing agreements,
-A.5.21,Managing information security in the ICT supply chain,Organizational,CC9.2,CC3.2,partial,Subservice organisation list and sub-processor register,SOC 2 treats subservice organisations formally - carve-out or inclusive method must be decided
+A.5.21,Managing information security in the ICT supply chain,Organizational,CC9.2,CC3.2,partial,Subservice organisation list and sub-processor register,SOC 2 treats subservice organisations formally - carve-out or inclusive method must be decided.
 A.5.22,"Monitoring, review and change management of supplier services",Organizational,CC9.2,CC4.1,direct,Annual vendor reassessments and reviews of vendor SOC 2 reports including CUECs,
 A.5.23,Information security for use of cloud services,Organizational,CC6.1,CC9.2; CC3.4,partial,Cloud service register and shared-responsibility matrix,
 A.5.24,Information security incident management planning and preparation,Organizational,CC7.4,CC7.3,direct,Incident response plan with defined roles and severity levels,
@@ -27,68 +27,68 @@ A.5.25,Assessment and decision on information security events,Organizational,CC7
 A.5.26,Response to information security incidents,Organizational,CC7.4,CC7.5,direct,"Incident tickets carrying timeline, actions taken and disposition rationale",
 A.5.27,Learning from information security incidents,Organizational,CC4.2,CC7.5,direct,Post-incident review records and the control changes that followed,
 A.5.28,Collection of evidence,Organizational,CC7.4,,partial,Evidence handling procedure and chain of custody records,
-A.5.29,Information security during disruption,Organizational,A1.2,CC7.5; CC9.1,direct,Business continuity plan including its security provisions,Only in scope if the Availability category is selected
-A.5.30,ICT readiness for business continuity,Organizational,A1.2,A1.3; CC9.1,direct,"Business impact analysis, RTO/RPO definitions, disaster recovery test results",Only in scope if the Availability category is selected
+A.5.29,Information security during disruption,Organizational,A1.2,CC7.5; CC9.1,direct,Business continuity plan including its security provisions,Only in scope if the Availability category is selected.
+A.5.30,ICT readiness for business continuity,Organizational,A1.2,A1.3; CC9.1,direct,"Business impact analysis, RTO/RPO definitions, disaster recovery test results",Only in scope if the Availability category is selected.
 A.5.31,"Legal, statutory, regulatory and contractual requirements",Organizational,CC2.3,CC3.1,direct,Legal and regulatory obligations register,
 A.5.32,Intellectual property rights,Organizational,CC5.3,,supporting,Software licence register and intellectual property policy,
-A.5.33,Protection of records,Organizational,C1.1,C1.2; CC6.1,direct,Retention schedule with secure storage and disposal evidence,
-A.5.34,Privacy and protection of PII,Organizational,C1.1,CC6.1,partial,"Privacy notice, PII inventory, and data subject / right to be forgotten request records","Full coverage sits in the SOC 2 Privacy category, which is out of scope in this version"
+A.5.33,Protection of records,Organizational,C1.1,C1.2; CC6.1,direct,Retention schedule with secure storage and disposal evidence,Only in scope if the Confidentiality category is selected.
+A.5.34,Privacy and protection of PII,Organizational,C1.1,CC6.1,partial,"Privacy notice, PII inventory, and data subject / right to be forgotten request records","Only in scope if the Confidentiality category is selected. Full coverage sits in the SOC 2 Privacy category, which is out of scope in this version."
 A.5.35,Independent review of information security,Organizational,CC4.1,CC4.2,direct,"Internal audit plan, audit reports and corrective actions",
 A.5.36,"Compliance with policies, rules and standards for information security",Organizational,CC4.1,CC5.3,direct,Compliance monitoring results and the exception register,
 A.5.37,Documented operating procedures,Organizational,CC5.3,CC8.1,direct,Standard operating procedures and runbooks under version control,
-A.6.1,Screening,People,,,,,TODO
-A.6.2,Terms and conditions of employment,People,,,,,TODO
-A.6.3,"Information security awareness, education and training",People,,,,,TODO
-A.6.4,Disciplinary process,People,,,,,TODO
-A.6.5,Responsibilities after termination or change of employment,People,,,,,TODO
-A.6.6,Confidentiality or non-disclosure agreements,People,,,,,TODO
-A.6.7,Remote working,People,,,,,TODO
-A.6.8,Information security event reporting,People,,,,,TODO
-A.7.1,Physical security perimeters,Physical,,,,,TODO
-A.7.2,Physical entry,Physical,,,,,TODO
-A.7.3,"Securing offices, rooms and facilities",Physical,,,,,TODO
-A.7.4,Physical security monitoring,Physical,,,,,TODO
-A.7.5,Protecting against physical and environmental threats,Physical,,,,,TODO
-A.7.6,Working in secure areas,Physical,,,,,TODO
-A.7.7,Clear desk and clear screen,Physical,,,,,TODO
-A.7.8,Equipment siting and protection,Physical,,,,,TODO
-A.7.9,Security of assets off-premises,Physical,,,,,TODO
-A.7.10,Storage media,Physical,,,,,TODO
-A.7.11,Supporting utilities,Physical,,,,,TODO
-A.7.12,Cabling security,Physical,,,,,TODO
-A.7.13,Equipment maintenance,Physical,,,,,TODO
-A.7.14,Secure disposal or re-use of equipment,Physical,,,,,TODO
-A.8.1,User end point devices,Technological,,,,,TODO
-A.8.2,Privileged access rights,Technological,,,,,TODO
-A.8.3,Information access restriction,Technological,,,,,TODO
-A.8.4,Access to source code,Technological,,,,,TODO
-A.8.5,Secure authentication,Technological,,,,,TODO
-A.8.6,Capacity management,Technological,,,,,TODO
-A.8.7,Protection against malware,Technological,,,,,TODO
-A.8.8,Management of technical vulnerabilities,Technological,,,,,TODO
-A.8.9,Configuration management,Technological,,,,,TODO
-A.8.10,Information deletion,Technological,,,,,TODO
-A.8.11,Data masking,Technological,,,,,TODO
-A.8.12,Data leakage prevention,Technological,,,,,TODO
-A.8.13,Information backup,Technological,,,,,TODO
-A.8.14,Redundancy of information processing facilities,Technological,,,,,TODO
-A.8.15,Logging,Technological,,,,,TODO
-A.8.16,Monitoring activities,Technological,,,,,TODO
-A.8.17,Clock synchronization,Technological,,,,,TODO
-A.8.18,Use of privileged utility programs,Technological,,,,,TODO
-A.8.19,Installation of software on operational systems,Technological,,,,,TODO
-A.8.20,Networks security,Technological,,,,,TODO
-A.8.21,Security of network services,Technological,,,,,TODO
-A.8.22,Segregation of networks,Technological,,,,,TODO
-A.8.23,Web filtering,Technological,,,,,TODO
-A.8.24,Use of cryptography,Technological,,,,,TODO
-A.8.25,Secure development life cycle,Technological,,,,,TODO
-A.8.26,Application security requirements,Technological,,,,,TODO
-A.8.27,Secure system architecture and engineering principles,Technological,,,,,TODO
-A.8.28,Secure coding,Technological,,,,,TODO
-A.8.29,Security testing in development and acceptance,Technological,,,,,TODO
-A.8.30,Outsourced development,Technological,,,,,TODO
-A.8.31,"Separation of development, test and production environments",Technological,,,,,TODO
-A.8.32,Change management,Technological,,,,,TODO
-A.8.33,Test information,Technological,,,,,TODO
-A.8.34,Protection of information systems during audit testing,Technological,,,,,TODO
+A.6.1,Screening,People,CC1.4,CC1.1,partial,"Background-check policy, completed screening records and documented exceptions",
+A.6.2,Terms and conditions of employment,People,CC2.2,CC1.5; CC1.1,partial,"Signed employment agreements, job descriptions, employee handbook and security policy acknowledgements","Employment terms communicate responsibilities, but additional oversight and enforcement evidence is required to fully satisfy CC1.5."
+A.6.3,"Information security awareness, education and training",People,CC2.2,CC1.4,direct,"Security awareness training records, completion reports, training content, quiz results and policy acknowledgement records","SOC 2 tests the full population for the period, not a sample - keep joiner training evidence for mid-period hires."
+A.6.4,Disciplinary process,People,CC1.5,CC1.1,direct,"Disciplinary policy, HR disciplinary procedure, employee acknowledgements and anonymized disciplinary case records",SOC 2 looks for evidence the process was applied consistently; ISO accepts the documented procedure.
+A.6.5,Responsibilities after termination or change of employment,People,CC1.5,CC1.1; CC6.3,partial,"Offboarding and role-change procedures, continuing confidentiality obligations, exit acknowledgements and access-removal records",The control primarily concerns continuing security obligations. Access removal supports CC6.3 but is mainly addressed by ISO A.5.18.
+A.6.6,Confidentiality or non-disclosure agreements,People,CC1.1,CC1.5; C1.1,partial,"Signed confidentiality and non-disclosure agreements, NDA templates, review records and an agreement-tracking register",C1.1 is only in scope if the Confidentiality category is selected. The NDA creates the obligation but does not by itself evidence the confidential-information lifecycle.
+A.6.7,Remote working,People,CC6.1,CC6.6; CC6.7,partial,"Remote-working policy, VPN and MFA configuration, device-compliance reports, MDM records and remote-access logs",Remote-working controls support logical access and transmission security but do not independently satisfy the full scope of CC6.1.
+A.6.8,Information security event reporting,People,CC7.3,CC2.2; CC7.4,partial,"Security-event reporting procedure, reporting channels, awareness materials, submitted event tickets and reporting-timeliness metrics","Reporting provides event intake, but additional triage and assessment evidence is required to fully satisfy CC7.3."
+A.7.1,Physical security perimeters,Physical,CC6.4,A1.2,direct,"Physical security zoning plan, facility floor plans, secure-area definitions, badge-access configuration and perimeter inspection records","A1.2 is relevant only when the Availability category is in scope. The perimeter must be supported by operating physical-access controls, not only documented boundaries."
+A.7.2,Physical entry,Physical,CC6.4,CC6.3,direct,"Physical-access procedure, approved badge-access list, entry logs, visitor records, periodic access reviews and revoked-badge records","Evidence should demonstrate the complete physical-access lifecycle: authorization, provisioning, monitoring, review and timely removal."
+A.7.3,"Securing offices, rooms and facilities",Physical,CC6.4,A1.2,direct,"Physical-security standard, facility risk assessments, secure-room designs, lock and alarm inspection records and documented site walkthroughs","A1.2 is relevant when Availability is in scope. The control should be validated through physical inspection, not only policy documentation."
+A.7.4,Physical security monitoring,Physical,CC6.4,CC7.2,direct,"CCTV coverage plan, badge-access logs, alarm-event records, physical-monitoring procedures, retention settings and investigation tickets",Physical monitoring directly supports CC6.4. It only partially supports CC7.2 because that criterion also covers logical and technical monitoring across system components.
+A.7.5,Protecting against physical and environmental threats,Physical,A1.2,CC9.1; CC3.2,direct,"Physical and environmental risk assessment, fire-protection records, water-leak detection tests, temperature-monitoring reports and emergency-response plans","Only in scope if the Availability category is selected. A1.2 applies only when Availability is included in the SOC 2 scope. Otherwise, the control provides partial or supporting evidence for CC9.1 and CC3.2."
+A.7.6,Working in secure areas,Physical,CC6.4,CC5.3,partial,"Secure-area working procedure, authorized-personnel lists, visitor escort records, device restrictions, training records and documented area inspections","This control addresses behavior inside secure areas. Physical-entry authorization, logging and removal must be covered by additional controls such as A.7.2."
+A.7.7,Clear desk and clear screen,Physical,CC6.1,C1.1; CC5.3,partial,"Clear-desk and clear-screen policy, automatic screen-lock configuration, workplace inspection records, secure-storage controls and confidential-waste disposal records",C1.1 is relevant when Confidentiality is in scope. Policy acknowledgement alone is insufficient; technical screen-lock enforcement and operating evidence should also be reviewed.
+A.7.8,Equipment siting and protection,Physical,A1.2,CC6.4; C1.1,direct,"Equipment-location plans, secure-rack configurations, environmental sensor reports, physical inspection records and documented equipment-protection requirements",A1.2 applies when Availability is in scope. C1.1 is relevant when Confidentiality is in scope. Equipment placement should be verified through physical inspection.
+A.7.9,Security of assets off-premises,Physical,CC6.4,CC6.7; C1.1,partial,"Off-premises asset policy, asset checkout records, device inventory, encryption and MDM reports, travel-security guidance and lost-device incident records",C1.1 is relevant when Confidentiality is in scope. CC6.5 is more appropriately mapped to secure disposal or reuse under A.7.14.
+A.7.10,Storage media,Physical,CC6.7,CC6.5; C1.1; C1.2,partial,"Storage-media policy, approved-media inventory, encryption records, removable-media control logs, chain-of-custody forms and destruction certificates","C1.1 and C1.2 apply when Confidentiality is in scope. Media disposal supports CC6.5, while movement and removal primarily support CC6.7."
+A.7.11,Supporting utilities,Physical,A1.2,CC9.1,direct,"UPS and generator test records, preventive-maintenance records, environmental monitoring logs, utility capacity assessments and redundant internet connection records",Only in scope if the Availability category is selected. A1.2 directly addresses environmental protections and recovery infrastructure supporting system availability.
+A.7.12,Cabling security,Physical,CC6.4,CC6.7,partial,"Cabling diagrams, locked network-cabinet records, physical inspection reports, cable-routing standards, patch-panel access records and photographs of protected cable routes","A.7.12 supports physical protection and secure transmission, but it covers only the cabling component of the broader CC6.4 physical access requirement."
+A.7.13,Equipment maintenance,Physical,A1.2,CC8.1,direct,"Preventive-maintenance schedule, completed maintenance records, service tickets, vendor maintenance agreements, equipment inspection results and change approvals","Only in scope if the Availability category is selected. A1.2 directly addresses the maintenance of infrastructure supporting availability. CC8.1 also applies when maintenance introduces hardware, firmware or configuration changes."
+A.7.14,Secure disposal or re-use of equipment,Physical,CC6.5,C1.2,direct,"Media-sanitization records, secure-wipe logs, certificates of destruction, asset-disposal records, chain-of-custody forms and equipment re-use checklists",CC6.5 directly requires information to be rendered unreadable before physical and logical protections over equipment are removed. C1.2 additionally applies when confidential information is disposed of.
+A.8.1,User end point devices,Technological,,,,,
+A.8.2,Privileged access rights,Technological,,,,,
+A.8.3,Information access restriction,Technological,,,,,
+A.8.4,Access to source code,Technological,,,,,
+A.8.5,Secure authentication,Technological,,,,,
+A.8.6,Capacity management,Technological,,,,,
+A.8.7,Protection against malware,Technological,,,,,
+A.8.8,Management of technical vulnerabilities,Technological,,,,,
+A.8.9,Configuration management,Technological,,,,,
+A.8.10,Information deletion,Technological,,,,,
+A.8.11,Data masking,Technological,,,,,
+A.8.12,Data leakage prevention,Technological,,,,,
+A.8.13,Information backup,Technological,,,,,
+A.8.14,Redundancy of information processing facilities,Technological,,,,,
+A.8.15,Logging,Technological,,,,,
+A.8.16,Monitoring activities,Technological,,,,,
+A.8.17,Clock synchronization,Technological,,,,,
+A.8.18,Use of privileged utility programs,Technological,,,,,
+A.8.19,Installation of software on operational systems,Technological,,,,,
+A.8.20,Networks security,Technological,,,,,
+A.8.21,Security of network services,Technological,,,,,
+A.8.22,Segregation of networks,Technological,,,,,
+A.8.23,Web filtering,Technological,,,,,
+A.8.24,Use of cryptography,Technological,,,,,
+A.8.25,Secure development life cycle,Technological,,,,,
+A.8.26,Application security requirements,Technological,,,,,
+A.8.27,Secure system architecture and engineering principles,Technological,,,,,
+A.8.28,Secure coding,Technological,,,,,
+A.8.29,Security testing in development and acceptance,Technological,,,,,
+A.8.30,Outsourced development,Technological,,,,,
+A.8.31,"Separation of development, test and production environments",Technological,,,,,
+A.8.32,Change management,Technological,,,,,
+A.8.33,Test information,Technological,,,,,
+A.8.34,Protection of information systems during audit testing,Technological,,,,,
